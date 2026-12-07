@@ -35,6 +35,10 @@
 
 481 Project 2 is the second project of a Software Engineering course. The repository holds eight small Java exercises that came as starter code, among them a visitor pattern demo, a method suggestion engine built on an ANTLR Java grammar and an XML graph generator. The coursework is the branchCoverage folder. That project started at 8 percent test coverage and needed JUnit tests to reach 100 percent, measured with JaCoCo. The last commit message records that JaCoCo reported 100 percent.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/SecondProjectFor481/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/SecondProjectFor481" alt="Avatars of the people who contributed to 481 Project 2"></a>
+</p>
+
 ---
 
 ## Why 481 Project 2
